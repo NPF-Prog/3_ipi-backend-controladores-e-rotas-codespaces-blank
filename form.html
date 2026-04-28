@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload de Imagem</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; padding: 50px; }
+        .form-container { border: 1px solid #ccc; padding: 20px; border-radius: 8px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); }
+        .group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        button { background-color: #007bff; color: white; border: none; padding: 10px 15px; border-radius: 4px; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Enviar Nova Imagem</h2>
+    
+    <form action="/imagem/upload" method="POST" enctype="multipart/form-data">
+        
+        <div class="group">
+            <label for="titulo">Título da Imagem:</label>
+            <input type="text" id="titulo" name="titulo" required>
+        </div>
+
+        <div class="group">
+            <label for="arquivo">Selecione a Imagem:</label>
+            <input type="file" id="arquivo" name="arquivo" accept="image/*" required>
+        </div>
+
+        <button type="submit">Fazer Upload</button>
+        
+    </form>
+</div>
+
+</body>
+</html>
